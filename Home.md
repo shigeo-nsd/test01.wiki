@@ -1,3 +1,5 @@
+
+***
 Welcome to the test01 wiki!
 
 テストページ
@@ -5,3 +7,4 @@ Welcome to the test01 wiki!
 * あああ
 * bbb
 * ccc
+***
